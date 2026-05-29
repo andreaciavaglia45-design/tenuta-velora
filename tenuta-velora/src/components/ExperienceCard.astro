@@ -1,0 +1,24 @@
+---
+type Experience = {
+  nome: string;
+  slug: string;
+  durata: string;
+  descrizioneBreve: string;
+  cta: string;
+  immagine: string;
+};
+
+const { experience } = Astro.props as { experience: Experience };
+---
+
+<article class="experience-card" data-reveal>
+  <div class="experience-card__image image-reveal">
+    <img src={experience.immagine} alt={experience.nome} loading="lazy" decoding="async" />
+  </div>
+  <div class="experience-card__content">
+    <p class="experience-card__meta">Esperienza privata · {experience.durata}</p>
+    <h3>{experience.nome}</h3>
+    <p>{experience.descrizioneBreve}</p>
+    <a class="text-link" href={`/contatti/?esperienza=${experience.slug}`}>{experience.cta}</a>
+  </div>
+</article>

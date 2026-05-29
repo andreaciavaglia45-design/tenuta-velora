@@ -1,0 +1,94 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import CTASection from "../components/CTASection.astro";
+---
+
+<BaseLayout
+  title="Territorio"
+  description="Il territorio di Tenuta Velora: suoli galestrosi, colline ventilate, bosco, biodiversità e agricoltura di precisione."
+  image="/images/territory-hills.png"
+>
+  <Hero
+    eyebrow="Territorio"
+    title="Una collina che insegna misura"
+    text="Velora Alta è un luogo immaginario ma plausibile: suoli chiari, altitudine, correnti serali e una biodiversità che entra nel carattere dei vini."
+    image="/images/territory-hills.png"
+    ctaLabel="Leggi il Journal"
+    ctaHref="/journal/"
+  />
+
+  <section class="section">
+    <div class="container territory-map">
+      <div class="territory-notes">
+        <SectionIntro
+          eyebrow="Microclima"
+          title="Tre elementi, una sola identità"
+          text="Il territorio di Velora non viene raccontato come ornamento, ma come sistema agricolo: suolo, aria e biodiversità dialogano in ogni scelta."
+        />
+        <div class="territory-note" data-reveal>
+          <h3>Suoli galestrosi</h3>
+          <p>La matrice sassosa favorisce drenaggio e radici profonde. Nei vini si traduce in tensione, profilo salino e tannini più asciutti.</p>
+        </div>
+        <div class="territory-note" data-reveal>
+          <h3>Venti serali</h3>
+          <p>Le correnti provenienti dal bosco abbassano la temperatura dopo il tramonto, preservando acidità e nitidezza aromatica.</p>
+        </div>
+        <div class="territory-note" data-reveal>
+          <h3>Bosco e oliveto</h3>
+          <p>Il mosaico agricolo protegge la biodiversità, riduce la pressione delle monocolture e rende il paesaggio più resiliente.</p>
+        </div>
+      </div>
+      <div class="media-frame image-reveal">
+        <img src="/images/vineyard-rows.png" alt="Filari di vite sulle colline di Velora" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--olive">
+    <div class="container editorial-grid">
+      <div class="media-frame image-reveal">
+        <img src="/images/olive-grove.png" alt="Oliveto e macchia mediterranea intorno alla tenuta" loading="lazy" decoding="async" />
+      </div>
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Agricoltura</p>
+        <h2>La cura del suolo come scelta di stile</h2>
+        <p>Inerbimento, lavorazioni leggere e osservazione della disponibilità idrica sono strumenti quotidiani. Non parliamo di sostenibilità come claim, ma come disciplina pratica.</p>
+        <p>Un suolo vivo permette maturazioni più lente e meno traumatiche. Da qui nasce la parte più riconoscibile dei vini: profondità senza pesantezza, profumo senza eccesso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Parcelle"
+        title="Ogni vigna ha un passo diverso"
+        text="Le parcelle alte danno vini tesi e luminosi. Quelle riparate dal bosco portano materia più scura, tannino fitto e maturazioni progressive."
+        align="center"
+      />
+      <div class="stat-grid">
+        <div class="stat" data-reveal>
+          <strong>420</strong>
+          <span>metri di altitudine media nelle vigne alte</span>
+        </div>
+        <div class="stat" data-reveal>
+          <strong>11</strong>
+          <span>gradi medi di escursione termica estiva</span>
+        </div>
+        <div class="stat" data-reveal>
+          <strong>6</strong>
+          <span>essenze spontanee monitorate negli inerbimenti</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Cammina il territorio prima di degustarlo"
+    text="Le esperienze in tenuta iniziano spesso tra i filari, perché il bicchiere diventa più chiaro quando si vede da dove arriva."
+    ctaLabel="Vedi esperienze"
+    ctaHref="/esperienze/"
+  />
+</BaseLayout>

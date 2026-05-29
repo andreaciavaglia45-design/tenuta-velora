@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import ExperienceCard from "../components/ExperienceCard.astro";
+import CTASection from "../components/CTASection.astro";
+import experiences from "../data/experiences.json";
+---
+
+<BaseLayout
+  title="Esperienze"
+  description="Visite private, degustazioni e pranzi tra le vigne a Tenuta Velora, pensati per piccoli gruppi e appassionati di vino."
+  image="/images/experiences/degustazione-velora.png"
+>
+  <Hero
+    eyebrow="Esperienze"
+    title="Ospitalità senza fretta"
+    text="Ogni visita è costruita per piccoli gruppi, con tempi distesi, calici scelti e un racconto concreto della tenuta."
+    image="/images/experiences-hero.png"
+    ctaLabel="Richiedi disponibilità"
+    ctaHref="/contatti/"
+  />
+
+  <section class="section">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Percorsi"
+        title="Tre modi per abitare la tenuta"
+        text="Dalla degustazione introduttiva alla verticale in barricaia, ogni esperienza mantiene un tono riservato e professionale."
+      />
+      <div class="experience-grid">
+        {experiences.map((experience) => <ExperienceCard experience={experience} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container experience-detail-grid">
+      {experiences.map((experience) => (
+        <article class="experience-detail" data-reveal>
+          <p class="eyebrow">{experience.durata}</p>
+          <h2>{experience.nome}</h2>
+          {experience.descrizioneLunga.map((paragraph) => <p>{paragraph}</p>)}
+          <h3>Cosa include</h3>
+          <ul>
+            {experience.cosaInclude.map((item) => <li>{item}</li>)}
+          </ul>
+          <a class="text-link" href={`/contatti/?esperienza=${experience.slug}`}>{experience.cta}</a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container editorial-grid">
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Accoglienza</p>
+        <h2>Il vino al centro, il servizio intorno</h2>
+        <p>Non proponiamo esperienze standardizzate. Ogni prenotazione viene confermata in base alla stagione, al numero di ospiti e alla disponibilità delle sale.</p>
+        <p>Il nostro obiettivo è creare un tempo di qualità: tavola curata, calici giusti, conversazione competente e nessuna fretta di arrivare alla bottiglia successiva.</p>
+      </div>
+      <div class="media-frame image-reveal">
+        <img src="/images/experiences/private-tasting.png" alt="Sala privata per degustazione in cantina" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Organizza la tua visita"
+    text="Indica data, numero di ospiti e tipo di esperienza. Ti risponderemo con la proposta più adatta alla stagione."
+    ctaLabel="Scrivi alla tenuta"
+    ctaHref="/contatti/"
+    tone="light"
+  />
+</BaseLayout>

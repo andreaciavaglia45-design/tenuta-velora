@@ -1,0 +1,60 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../../components/Hero.astro";
+import SectionIntro from "../../components/SectionIntro.astro";
+import WineCard from "../../components/WineCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import wines from "../../data/wines.json";
+---
+
+<BaseLayout
+  title="I Vini"
+  description="La collezione vini di Tenuta Velora: rossi di collina, bianco luminoso, rosato gastronomico e metodo classico brut nature."
+  image="/images/wines/velora-rosso-riserva.png"
+>
+  <Hero
+    eyebrow="I Vini"
+    title="Una collezione essenziale, senza rumore"
+    text="Ogni etichetta nasce per occupare un posto preciso: freschezza, profondità, tavola, evoluzione. Nessun vino è pensato come semplice variazione."
+    image="/images/wines-hero.png"
+    ctaLabel="Prenota una degustazione"
+    ctaHref="/esperienze/"
+  />
+
+  <section class="section">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Collezione"
+        title="Cinque interpretazioni del paesaggio"
+        text="Dati tecnici, note di degustazione e abbinamenti sono gestiti in JSON, così ogni scheda può essere aggiornata come in un piccolo CMS."
+      />
+      <div class="wine-grid wine-grid--all">
+        {wines.map((wine) => <WineCard wine={wine} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--olive">
+    <div class="container editorial-grid">
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Stile</p>
+        <h2>Il lusso della precisione quieta</h2>
+        <p>Lo stile Velora evita concentrazioni inutili e profumi costruiti. Cerchiamo vini capaci di muoversi con eleganza tra materia e freschezza, sempre leggibili a tavola.</p>
+        <p>Ogni annata porta differenze, ma resta una direzione comune: tannini fini, sapidità, legno misurato, finali puliti e persistenti.</p>
+      </div>
+      <div class="media-frame image-reveal">
+        <img src="/images/wines-table.png" alt="Selezione di vini Tenuta Velora in degustazione" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Assaggia la collezione in cantina"
+    text="La degustazione Velora attraversa le cinque etichette principali, con focus su parcelle, annate e abbinamenti."
+    ctaLabel="Prenota degustazione"
+    ctaHref="/contatti/"
+    secondaryLabel="Esplora le esperienze"
+    secondaryHref="/esperienze/"
+    tone="light"
+  />
+</BaseLayout>

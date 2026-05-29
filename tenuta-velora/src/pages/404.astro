@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+---
+
+<BaseLayout
+  title="Pagina non trovata"
+  description="La pagina richiesta non esiste o è stata spostata. Torna alla homepage di Tenuta Velora."
+  image="/images/hero-estate.png"
+>
+  <Hero
+    variant="compact"
+    eyebrow="404"
+    title="Questa strada non porta alla tenuta"
+    text="La pagina che cerchi non è disponibile. Puoi tornare alla homepage o continuare la visita dalla collezione vini."
+    image="/images/hero-estate.png"
+    ctaLabel="Torna alla homepage"
+    ctaHref="/"
+    secondaryLabel="Scopri i vini"
+    secondaryHref="/i-vini/"
+  />
+</BaseLayout>

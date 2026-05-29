@@ -1,0 +1,108 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import CTASection from "../components/CTASection.astro";
+---
+
+<BaseLayout
+  title="Case Study Portfolio"
+  description="Case study del progetto Tenuta Velora: sito Astro premium per cantina italiana immaginaria, con contenuti dinamici, design editoriale e SEO."
+  image="/images/case-study-hero.png"
+>
+  <Hero
+    eyebrow="Portfolio Case Study"
+    title="Tenuta Velora, wine brand website"
+    text="Un sito custom in Astro per una cantina premium immaginaria: contenuti strutturati, pagine dinamiche, design editoriale e una base pronta per Vercel."
+    image="/images/case-study-hero.png"
+    ctaLabel="Vedi la homepage"
+    ctaHref="/"
+    secondaryLabel="Esplora i vini"
+    secondaryHref="/i-vini/"
+  />
+
+  <section class="section">
+    <div class="container case-grid">
+      <div data-reveal>
+        <p class="eyebrow">Obiettivo</p>
+        <h2>Un progetto credibile, non una demo generica</h2>
+      </div>
+      <div class="copy-stack" data-reveal>
+        <p>Tenuta Velora è stata progettata come se fosse un incarico reale per una cantina italiana di fascia alta. La struttura evita e-commerce, promozioni aggressive e layout da landing page, privilegiando racconto, reputazione e prenotazione esperienze.</p>
+        <p>Il sito mostra come presentare un brand wine premium con un approccio statico moderno: pagine veloci, contenuti aggiornabili da JSON, componenti riutilizzabili e SEO curata per ogni sezione.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Deliverable"
+        title="Cosa contiene il progetto"
+        text="Una base completa pronta per GitHub e Vercel, pensata per essere rifinita con fotografia reale e collegata a un CMS quando necessario."
+      />
+      <ul class="case-list">
+        <li data-reveal>
+          <strong>Architettura Astro</strong>
+          <span>Homepage, pagine editoriali, archivi, schede dinamiche per vini e articoli Journal.</span>
+        </li>
+        <li data-reveal>
+          <strong>CMS simulato</strong>
+          <span>Dati strutturati in JSON per vini, esperienze e articoli, con contenuti italiani già pronti.</span>
+        </li>
+        <li data-reveal>
+          <strong>Design system leggero</strong>
+          <span>Componenti riutilizzabili, palette premium, tipografia editoriale, card, CTA, navbar e footer.</span>
+        </li>
+        <li data-reveal>
+          <strong>SEO e performance</strong>
+          <span>Meta tag, Open Graph, sitemap dinamica, robots.txt, HTML semantico e JavaScript ridotto.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container editorial-grid">
+      <div class="media-frame image-reveal">
+        <img src="/images/case-study-system.png" alt="Sistema visivo editoriale del progetto Tenuta Velora" loading="lazy" decoding="async" />
+      </div>
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Direzione creativa</p>
+        <h2>Luxury naturale, senza artificio</h2>
+        <p>La palette lavora su ivory, charcoal, burgundy, oliva e oro spento. L'immaginario è ampio e materico: grandi immagini, sezioni ariose, ritmo editoriale e micro-interazioni discrete.</p>
+        <p>La tipografia combina un serif elegante per le headline e un sans moderno per leggibilità, creando un equilibrio tra tradizione e contemporaneità.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container case-grid">
+      <div data-reveal>
+        <p class="eyebrow">Come presentarlo</p>
+        <h2>Note per il portfolio</h2>
+      </div>
+      <ul class="case-list" data-reveal>
+        <li>
+          <strong>Posizionamento</strong>
+          <span>Presentalo come concept premium per hospitality e wine branding, non come semplice template.</span>
+        </li>
+        <li>
+          <strong>Processo</strong>
+          <span>Mostra palette, componenti, modello dati e pagine dinamiche per dimostrare metodo progettuale.</span>
+        </li>
+        <li>
+          <strong>Possibile evoluzione</strong>
+          <span>Sostituisci i placeholder con shooting reale, collega un CMS headless e aggiungi form serverless su Vercel.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <CTASection
+    title="Un progetto pronto da pubblicare e rifinire"
+    text="Il sito è già strutturato per deploy statico. Le prossime evoluzioni naturali sono fotografia reale, CMS e analytics privacy-first."
+    ctaLabel="Torna alla homepage"
+    ctaHref="/"
+  />
+</BaseLayout>

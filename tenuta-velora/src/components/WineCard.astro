@@ -1,0 +1,31 @@
+---
+type Wine = {
+  nome: string;
+  slug: string;
+  annata: string;
+  categoria: string;
+  vitigno: string;
+  descrizioneBreve: string;
+  immagine: string;
+};
+
+const { wine } = Astro.props as { wine: Wine };
+---
+
+<article class="wine-card" data-reveal>
+  <a href={`/i-vini/${wine.slug}/`} aria-label={`Scopri ${wine.nome}`}>
+    <div class="wine-card__image image-reveal">
+      <img src={wine.immagine} alt={`Bottiglia ${wine.nome}`} loading="lazy" decoding="async" />
+    </div>
+    <div class="wine-card__content">
+      <div class="wine-card__topline">
+        <p class="wine-card__meta">{wine.categoria}</p>
+        <span>{wine.annata}</span>
+      </div>
+      <h3>{wine.nome}</h3>
+      <p class="wine-card__variety">{wine.vitigno}</p>
+      <p>{wine.descrizioneBreve}</p>
+      <span class="text-link">Scheda vino</span>
+    </div>
+  </a>
+</article>

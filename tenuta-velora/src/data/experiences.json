@@ -1,0 +1,56 @@
+[
+  {
+    "nome": "Degustazione Velora",
+    "slug": "degustazione-velora",
+    "durata": "90 minuti",
+    "descrizioneBreve": "Un percorso intimo tra cantina, barricaia e cinque etichette rappresentative.",
+    "descrizioneLunga": [
+      "La visita inizia nel cortile storico, attraversa la cantina di vinificazione e si conclude nella sala degustazione affacciata sulle vigne alte.",
+      "Ogni calice viene introdotto con un racconto essenziale: parcella, annata, scelta di cantina e possibile evoluzione nel tempo. Il ritmo è lento, pensato per ascoltare il vino senza sovraccaricarlo di parole."
+    ],
+    "cosaInclude": [
+      "Visita guidata alla tenuta e alla barricaia",
+      "Degustazione di cinque vini",
+      "Olio extravergine della tenuta e pane a lievitazione naturale",
+      "Scheda tecnica digitale dei vini degustati"
+    ],
+    "cta": "Prenota la degustazione",
+    "immagine": "/images/experiences/degustazione-velora.png"
+  },
+  {
+    "nome": "Pranzo tra le Vigne",
+    "slug": "pranzo-tra-le-vigne",
+    "durata": "3 ore",
+    "descrizioneBreve": "Una tavola stagionale all'aperto, con cucina del territorio e vini in abbinamento.",
+    "descrizioneLunga": [
+      "Nei mesi più miti, la pergola tra i filari diventa una sala privata immersa nella luce. Il menu cambia con il mercato e con l'orto della tenuta.",
+      "La cucina lavora per sottrazione: prodotti locali, cotture pulite, erbe spontanee, olio nuovo. I vini vengono serviti in progressione, lasciando che ogni portata trovi il proprio passo."
+    ],
+    "cosaInclude": [
+      "Menu degustazione di quattro portate",
+      "Abbinamento con quattro vini Tenuta Velora",
+      "Passeggiata introduttiva in vigna",
+      "Acqua, caffè e piccola selezione di amari artigianali"
+    ],
+    "cta": "Richiedi disponibilità",
+    "immagine": "/images/experiences/pranzo-tra-le-vigne.png"
+  },
+  {
+    "nome": "Verticale in Barricaia",
+    "slug": "verticale-in-barricaia",
+    "durata": "2 ore",
+    "descrizioneBreve": "Un'esperienza su prenotazione dedicata alle annate storiche e ai vini da singola vigna.",
+    "descrizioneLunga": [
+      "La barricaia si apre a piccoli gruppi per un confronto verticale sulle annate che hanno definito lo stile Velora. È un percorso per chi desidera capire come il tempo modella materia, tannino e profumo.",
+      "Il tasting include vecchie annate conservate in cantina e un assaggio da botte quando disponibile. Il racconto resta concreto, tecnico quanto basta, sempre legato all'esperienza del bicchiere."
+    ],
+    "cosaInclude": [
+      "Degustazione verticale di quattro annate",
+      "Assaggio da botte secondo disponibilità",
+      "Tagliere di formaggi selezionati",
+      "Accesso privato alla barricaia"
+    ],
+    "cta": "Organizza la verticale",
+    "immagine": "/images/experiences/verticale-in-barricaia.png"
+  }
+]

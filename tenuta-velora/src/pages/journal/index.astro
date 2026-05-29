@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../../components/Hero.astro";
+import SectionIntro from "../../components/SectionIntro.astro";
+import JournalCard from "../../components/JournalCard.astro";
+import journal from "../../data/journal.json";
+---
+
+<BaseLayout
+  title="Journal"
+  description="Il Journal di Tenuta Velora: racconti dalla vigna, dalla cantina, dall'ospitalità e dal territorio."
+  image="/images/journal/vendemmia-lenta.png"
+>
+  <Hero
+    eyebrow="Journal"
+    title="Stagioni, scelte e piccoli dettagli"
+    text="Un archivio editoriale per raccontare ciò che accade prima del calice: lavoro agricolo, cucina, affinamento e vita della tenuta."
+    image="/images/journal-hero.png"
+    ctaLabel="Contatta la tenuta"
+    ctaHref="/contatti/"
+  />
+
+  <section class="section">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Articoli"
+        title="Letture dalla cantina"
+        text="Cinque contenuti completi in italiano, pronti per essere estesi in Markdown o collegati a un CMS headless."
+      />
+      <div class="journal-grid">
+        {journal.map((article) => <JournalCard article={article} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,142 @@
+[
+  {
+    "nome": "Velora Rosso Riserva",
+    "slug": "velora-rosso-riserva",
+    "annata": "2020",
+    "categoria": "Rosso Riserva",
+    "vitigno": "Sangiovese 82%, Canaiolo 12%, Colorino 6%",
+    "alcol": "14,5%",
+    "temperaturaServizio": "16-18 °C",
+    "affinamento": "18 mesi in tonneaux di rovere francese e 12 mesi in bottiglia",
+    "noteDegustative": [
+      "Ciliegia scura, prugna selvatica e viola appassita.",
+      "Tannino setoso, finale profondo con richiami di tabacco dolce e grafite.",
+      "Equilibrio tra materia, freschezza e una speziatura misurata."
+    ],
+    "abbinamenti": [
+      "Pappardelle al ragù di cinghiale",
+      "Brasato al vino rosso",
+      "Pecorino stagionato in grotta"
+    ],
+    "descrizioneBreve": "Il rosso identitario della tenuta, austero nella trama e luminoso nel finale.",
+    "descrizioneLunga": [
+      "Velora Rosso Riserva nasce dalle parcelle più alte, dove le radici affondano in suoli galestrosi e la brezza serale rallenta la maturazione. La vendemmia avviene a mano, con selezione in vigna e in cantina.",
+      "La fermentazione procede lentamente in tini troncoconici, con estrazioni leggere e continue. L'affinamento in legno grande e tonneaux usati lascia emergere la voce del Sangiovese: profondità, disciplina, un'eleganza che non cerca scorciatoie.",
+      "È un vino da tavole importanti, ma conserva una naturale bevibilità. Il tempo in bottiglia ne amplia il respiro, portando sfumature balsamiche e una persistenza fine."
+    ],
+    "immagine": "/images/wines/velora-rosso-riserva.png",
+    "featured": true
+  },
+  {
+    "nome": "Aurora del Bosco",
+    "slug": "aurora-del-bosco",
+    "annata": "2023",
+    "categoria": "Bianco Toscana",
+    "vitigno": "Vermentino 70%, Viognier 20%, Trebbiano Toscano 10%",
+    "alcol": "13%",
+    "temperaturaServizio": "9-11 °C",
+    "affinamento": "6 mesi sui lieviti fini in acciaio e cemento",
+    "noteDegustative": [
+      "Fiori bianchi, pesca gialla, scorza di cedro e timo limonato.",
+      "Bocca tesa e avvolgente, con sapidità marina e finale di mandorla fresca.",
+      "Profilo nitido, gastronomico, mai invadente."
+    ],
+    "abbinamenti": [
+      "Crudo di ricciola e agrumi",
+      "Risotto alle erbe di campo",
+      "Verdure grigliate con olio nuovo"
+    ],
+    "descrizioneBreve": "Un bianco luminoso e verticale, pensato per raccontare la parte più fresca della collina.",
+    "descrizioneLunga": [
+      "Aurora del Bosco proviene dai filari esposti a nord-est, circondati da querce e macchia mediterranea. La raccolta anticipata preserva acidità e profumi, mentre una piccola quota di Viognier aggiunge volume e una nota floreale.",
+      "La vinificazione avviene in assenza di ossigeno, con permanenza sui lieviti fini per costruire consistenza senza perdere precisione. Il risultato è un bianco di grande pulizia, elegante nel sorso e naturale negli abbinamenti.",
+      "Servito non troppo freddo, rivela una tessitura salina che lo rende ideale sia per la cucina di mare sia per piatti vegetali raffinati."
+    ],
+    "immagine": "/images/wines/aurora-del-bosco.png",
+    "featured": true
+  },
+  {
+    "nome": "Pietra Serena Rosato",
+    "slug": "pietra-serena-rosato",
+    "annata": "2024",
+    "categoria": "Rosato di Collina",
+    "vitigno": "Sangiovese 90%, Syrah 10%",
+    "alcol": "12,5%",
+    "temperaturaServizio": "8-10 °C",
+    "affinamento": "4 mesi in acciaio, con breve permanenza sulle fecce fini",
+    "noteDegustative": [
+      "Ribes rosso, melograno, rosa canina e una lieve nota di pepe bianco.",
+      "Sorso asciutto, croccante, con finale sapido e agrumato.",
+      "Colore tenue e carattere gastronomico."
+    ],
+    "abbinamenti": [
+      "Zuppa di pomodoro e basilico",
+      "Tartare di tonno",
+      "Pollo ruspante alle erbe"
+    ],
+    "descrizioneBreve": "Un rosato essenziale e contemporaneo, dalla freschezza precisa e dal profilo salino.",
+    "descrizioneLunga": [
+      "Pietra Serena nasce da una pressatura soffice delle uve rosse raccolte nelle prime ore del mattino. Il colore è una conseguenza naturale del contatto breve con le bucce, non un obiettivo estetico forzato.",
+      "La fermentazione a bassa temperatura conserva l'energia del frutto. Una piccola quota di Syrah contribuisce con ritmo speziato, mantenendo il vino asciutto, agile e adatto alla tavola.",
+      "È il vino delle giornate chiare in tenuta, ma non vive solo di estate: accompagna con grazia antipasti, carni bianche e cucina mediterranea."
+    ],
+    "immagine": "/images/wines/pietra-serena-rosato.png",
+    "featured": false
+  },
+  {
+    "nome": "Ombra Lunga",
+    "slug": "ombra-lunga",
+    "annata": "2019",
+    "categoria": "Rosso da Singola Vigna",
+    "vitigno": "Merlot 65%, Cabernet Franc 35%",
+    "alcol": "14%",
+    "temperaturaServizio": "16 °C",
+    "affinamento": "20 mesi in barrique di secondo e terzo passaggio, 18 mesi in bottiglia",
+    "noteDegustative": [
+      "Mora di rovo, cassis, alloro, cacao amaro e pietra bagnata.",
+      "Ingresso vellutato, centro bocca denso e tannino fitto ma cesellato.",
+      "Finale lungo, scuro, con ritorni balsamici."
+    ],
+    "abbinamenti": [
+      "Filetto di manzo al pepe verde",
+      "Agnello al forno con rosmarino",
+      "Cioccolato fondente 70%"
+    ],
+    "descrizioneBreve": "Il lato più profondo e notturno di Velora, nato da una parcella riparata dal bosco.",
+    "descrizioneLunga": [
+      "Ombra Lunga prende il nome dalla luce del tardo pomeriggio che attraversa la vigna più bassa della tenuta. Qui le uve maturano lentamente, protette dal bosco e da una ventilazione costante.",
+      "La vinificazione privilegia la finezza: follature manuali, macerazioni calibrate, legni non invasivi. Il Merlot dona volume, il Cabernet Franc traccia la spina aromatica e una nota erbacea nobile.",
+      "È un vino di profondità e silenzio, pensato per evolvere. In gioventù seduce per la materia, con gli anni rivela complessità, eleganza e una tensione minerale sempre più evidente."
+    ],
+    "immagine": "/images/wines/ombra-lunga.png",
+    "featured": true
+  },
+  {
+    "nome": "Le Lune Brut Nature",
+    "slug": "le-lune-brut-nature",
+    "annata": "2021",
+    "categoria": "Metodo Classico",
+    "vitigno": "Chardonnay 75%, Pinot Nero 25%",
+    "alcol": "12%",
+    "temperaturaServizio": "6-8 °C",
+    "affinamento": "36 mesi sui lieviti, dosaggio zero",
+    "noteDegustative": [
+      "Mela renetta, pane tostato, fiori di sambuco e scorza di limone.",
+      "Perlage fine, bocca asciutta, ritmo minerale e chiusura salina.",
+      "Stile essenziale, verticale, di grande pulizia."
+    ],
+    "abbinamenti": [
+      "Ostriche e limone",
+      "Tempura di verdure",
+      "Parmigiano Reggiano 36 mesi"
+    ],
+    "descrizioneBreve": "Uno spumante metodo classico senza dosaggio, scolpito su freschezza e precisione.",
+    "descrizioneLunga": [
+      "Le Lune Brut Nature nasce dai filari più freschi, dove Chardonnay e Pinot Nero mantengono acidità e finezza aromatica. La prima fermentazione avviene in acciaio, con una piccola parte in legno neutro.",
+      "La lunga sosta sui lieviti costruisce complessità senza appesantire. Il dosaggio zero lascia parlare la materia prima e mette in primo piano il carattere salino della collina.",
+      "È pensato per aprire una cena con misura, ma regge l'intero pasto quando la cucina cerca precisione, croccantezza e una luminosità mai gridata."
+    ],
+    "immagine": "/images/wines/le-lune-brut-nature.png",
+    "featured": false
+  }
+]

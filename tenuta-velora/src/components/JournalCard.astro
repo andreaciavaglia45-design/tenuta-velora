@@ -1,0 +1,28 @@
+---
+type Article = {
+  titolo: string;
+  slug: string;
+  categoria: string;
+  excerpt: string;
+  autore: string;
+  tempoLettura: string;
+  immagine: string;
+};
+
+const { article } = Astro.props as { article: Article };
+---
+
+<article class="journal-card" data-reveal>
+  <a href={`/journal/${article.slug}/`} aria-label={`Leggi ${article.titolo}`}>
+    <div class="journal-card__image image-reveal">
+      <img src={article.immagine} alt={article.titolo} loading="lazy" decoding="async" />
+    </div>
+    <div class="journal-card__content">
+      <p class="journal-card__meta">{article.categoria} · {article.tempoLettura}</p>
+      <h3>{article.titolo}</h3>
+      <p>{article.excerpt}</p>
+      <small>{article.autore}</small>
+      <span class="text-link">Leggi articolo</span>
+    </div>
+  </a>
+</article>

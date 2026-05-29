@@ -1,0 +1,45 @@
+---
+import Button from "./Button.astro";
+
+type Props = {
+  eyebrow?: string;
+  title: string;
+  text?: string;
+  image?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+  variant?: "home" | "page" | "compact";
+};
+
+const {
+  eyebrow,
+  title,
+  text,
+  image = "/images/hero-estate.png",
+  ctaLabel,
+  ctaHref,
+  secondaryLabel,
+  secondaryHref,
+  variant = "page"
+} = Astro.props;
+---
+
+<section class:list={["hero", `hero--${variant}`]} style={`--hero-image: url('${image}')`}>
+  <div class="hero__media" aria-hidden="true"></div>
+  <div class="hero__texture" aria-hidden="true"></div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+  <div class="hero__content" data-reveal>
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+    <h1>{title}</h1>
+    {text && <p class="hero__text">{text}</p>}
+    {(ctaLabel || secondaryLabel) && (
+      <div class="hero__actions">
+        {ctaLabel && ctaHref && <Button href={ctaHref} variant="primary">{ctaLabel}</Button>}
+        {secondaryLabel && secondaryHref && <Button href={secondaryHref} variant="ghost">{secondaryLabel}</Button>}
+      </div>
+    )}
+  </div>
+  <div class="hero__scroll" aria-hidden="true">Scroll</div>
+</section>

@@ -1,0 +1,36 @@
+---
+const links = [
+  { href: "/la-tenuta/", label: "La Tenuta" },
+  { href: "/i-vini/", label: "I Vini" },
+  { href: "/esperienze/", label: "Esperienze" },
+  { href: "/territorio/", label: "Territorio" },
+  { href: "/journal/", label: "Journal" },
+  { href: "/contatti/", label: "Contatti" }
+];
+
+const pathname = Astro.url.pathname;
+const isActive = (href: string) => href === "/" ? pathname === "/" : pathname.startsWith(href);
+---
+
+<header class="site-header" data-navbar>
+  <nav class="navbar" aria-label="Navigazione principale">
+    <a class="navbar__brand" href="/" aria-label="Tenuta Velora homepage">
+      <span class="navbar__mark" aria-hidden="true">TV</span>
+      <span class="navbar__name">Tenuta Velora</span>
+    </a>
+
+    <button class="navbar__toggle" type="button" aria-label="Apri menu" aria-expanded="false" data-menu-toggle>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="navbar__menu" data-menu>
+      {links.map((link) => (
+        <a class:list={["navbar__link", { "is-active": isActive(link.href) }]} href={link.href}>
+          {link.label}
+        </a>
+      ))}
+      <a class="navbar__cta" href="/case-study/">Case Study</a>
+    </div>
+  </nav>
+</header>

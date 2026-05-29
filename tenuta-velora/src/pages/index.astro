@@ -1,0 +1,144 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import WineCard from "../components/WineCard.astro";
+import ExperienceCard from "../components/ExperienceCard.astro";
+import JournalCard from "../components/JournalCard.astro";
+import CTASection from "../components/CTASection.astro";
+import wines from "../data/wines.json";
+import experiences from "../data/experiences.json";
+import journal from "../data/journal.json";
+
+const featuredWines = wines.filter((wine) => wine.featured).slice(0, 3);
+const latestArticles = journal.slice(0, 3);
+---
+
+<BaseLayout
+  title="Tenuta Velora, cantina premium italiana"
+  description="Tenuta Velora è una cantina immaginaria premium tra colline italiane, vini di parcella, esperienze private e ospitalità contemporanea."
+  image="/images/og-tenuta-velora.png"
+>
+  <Hero
+    variant="home"
+    eyebrow="Wine Estate · Toscana immaginaria"
+    title="Tenuta Velora"
+    text="Vini di collina, ospitalità privata e un'eleganza naturale costruita sul tempo lento della campagna italiana."
+    image="/images/hero-estate.png"
+    ctaLabel="Scopri i vini"
+    ctaHref="/i-vini/"
+    secondaryLabel="Esperienze in tenuta"
+    secondaryHref="/esperienze/"
+  />
+
+  <section class="section home-manifesto">
+    <div class="container manifesto-grid">
+      <div class="manifesto-kicker" data-reveal>
+        <span>01</span>
+        <p>Una tenuta immaginaria, progettata come un vero brand wine luxury.</p>
+      </div>
+      <div class="manifesto-copy" data-reveal>
+        <p class="eyebrow">Manifesto</p>
+        <h2>La misura è il nostro modo di abitare il vino.</h2>
+        <p>Velora interpreta la tradizione italiana con uno sguardo essenziale: vigne curate a mano, legni discreti, ospitalità riservata e vini capaci di unire profondità, freschezza e silenzio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-signature">
+    <div class="container signature-layout">
+      <div class="signature-media media-frame image-reveal">
+        <img src="/images/cellar-barrels.png" alt="Barricaia di Tenuta Velora" loading="lazy" decoding="async" />
+      </div>
+      <div class="signature-copy" data-reveal>
+        <p class="eyebrow">La Tenuta</p>
+        <h2>Radici antiche, forma contemporanea</h2>
+        <p>La cantina nasce intorno a un casale in pietra, restaurato con materiali naturali e linee pulite. Ogni scelta, dalla vigna alla sala degustazione, cerca una stessa qualità: proporzione.</p>
+        <a class="text-link" href="/la-tenuta/">Entrare nella tenuta</a>
+      </div>
+      <div class="stat-grid stat-grid--floating" data-reveal>
+        <div class="stat">
+          <strong>32</strong>
+          <span>ettari tra vigne, ulivi e bosco</span>
+        </div>
+        <div class="stat">
+          <strong>420</strong>
+          <span>metri sulle parcelle più fresche</span>
+        </div>
+        <div class="stat">
+          <strong>5</strong>
+          <span>etichette essenziali, nessun eccesso</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark home-wines">
+    <div class="container">
+      <div class="collection-head">
+        <SectionIntro
+          eyebrow="I Vini"
+          title="Una collezione corta, precisa, memorabile"
+          text="Ogni etichetta occupa un posto definito nella voce della tenuta: luce, profondità, tensione, tavola, tempo."
+        />
+        <a class="text-link" href="/i-vini/">Tutta la collezione</a>
+      </div>
+      <div class="wine-grid wine-grid--premium">
+        {featuredWines.map((wine) => <WineCard wine={wine} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="split-band split-band--territory">
+    <div class="split-band__media image-reveal">
+      <img src="/images/territory-hills.png" alt="Colline e vigneti del territorio di Velora" loading="lazy" decoding="async" />
+    </div>
+    <div class="split-band__content" data-reveal>
+      <p class="eyebrow">Territorio</p>
+      <h2>La collina come metodo</h2>
+      <p>Suoli galestrosi, argille chiare, bosco e correnti serali definiscono un microclima di equilibrio. Il territorio non è sfondo, ma una disciplina quotidiana.</p>
+      <a class="text-link" href="/territorio/">Leggi il territorio</a>
+    </div>
+  </section>
+
+  <section class="section home-experiences">
+    <div class="container">
+      <div class="experience-editorial">
+        <SectionIntro
+          eyebrow="Ospitalità"
+          title="Esperienze private, pensate come un rito lento"
+          text="Visite, degustazioni e tavole stagionali costruite per piccoli gruppi, con il ritmo giusto per ascoltare il luogo."
+        />
+        <div class="experience-note" data-reveal>
+          <p>La tenuta riceve solo su prenotazione. Ogni percorso cambia con la stagione, le annate disponibili e la luce del paesaggio.</p>
+        </div>
+      </div>
+      <div class="experience-grid">
+        {experiences.map((experience) => <ExperienceCard experience={experience} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light journal-preview">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Journal"
+        title="Appunti dalla vigna, dalla cantina e dalla tavola"
+        text="Racconti brevi per entrare nel lavoro agricolo, nelle scelte di cantina e nelle stagioni dell'ospitalità."
+      />
+      <div class="journal-grid">
+        {latestArticles.map((article) => <JournalCard article={article} />)}
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    eyebrow="Visite su prenotazione"
+    title="Vieni a leggere Velora nel bicchiere"
+    text="La tenuta accoglie piccoli gruppi, professionisti e appassionati con percorsi costruiti intorno al vino, alla cucina e al paesaggio."
+    ctaLabel="Contatta la tenuta"
+    ctaHref="/contatti/"
+    secondaryLabel="Vedi il case study"
+    secondaryHref="/case-study/"
+  />
+</BaseLayout>

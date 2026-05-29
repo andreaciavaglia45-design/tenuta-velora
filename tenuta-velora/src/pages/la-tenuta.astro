@@ -1,0 +1,83 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import CTASection from "../components/CTASection.astro";
+---
+
+<BaseLayout
+  title="La Tenuta"
+  description="Storia, architettura e filosofia produttiva di Tenuta Velora, cantina premium italiana tra vigne, bosco e ospitalità privata."
+  image="/images/tenuta-courtyard.png"
+>
+  <Hero
+    eyebrow="La Tenuta"
+    title="Una casa del vino pensata per durare"
+    text="Tenuta Velora unisce il rigore della cantina contemporanea alla quiete di un paesaggio agricolo rimasto integro."
+    image="/images/tenuta-courtyard.png"
+    ctaLabel="Scopri i vini"
+    ctaHref="/i-vini/"
+  />
+
+  <section class="section">
+    <div class="container editorial-grid">
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Origine</p>
+        <h2>Un casale in pietra, una nuova visione</h2>
+        <p>La storia immaginaria di Velora inizia con il recupero di un podere abbandonato, circondato da vecchie vigne, ulivi e un bosco di querce. Il progetto non cancella le tracce del passato: le ordina, le illumina, le rende abitabili.</p>
+        <p>La cantina è stata concepita come un luogo di lavoro preciso, ma anche come una soglia di accoglienza. I materiali sono pochi e sinceri: pietra locale, ferro brunito, rovere, calce naturale.</p>
+        <p>Il risultato è un'identità premium senza teatralità, dove ogni dettaglio ha una funzione e il paesaggio resta il primo protagonista.</p>
+      </div>
+      <div class="media-frame image-reveal">
+        <img src="/images/tenuta-courtyard.png" alt="Cortile in pietra della tenuta" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <SectionIntro
+        eyebrow="Metodo"
+        title="Produrre meno, ascoltare di più"
+        text="La produzione segue una logica di selezione. Ogni parcella viene vinificata separatamente, poi valutata senza fretta prima di entrare in una cuvée o diventare singola vigna."
+      />
+      <div class="stat-grid">
+        <div class="stat" data-reveal>
+          <strong>9</strong>
+          <span>parcelle vinificate separatamente in vendemmia</span>
+        </div>
+        <div class="stat" data-reveal>
+          <strong>18</strong>
+          <span>mesi medi di affinamento per i rossi principali</span>
+        </div>
+        <div class="stat" data-reveal>
+          <strong>4</strong>
+          <span>sale dedicate a degustazione, cucina e accoglienza</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container editorial-grid editorial-grid--reverse">
+      <div class="editorial-copy" data-reveal>
+        <p class="eyebrow">Cantina</p>
+        <h2>Una tecnologia che resta sullo sfondo</h2>
+        <p>Acciaio, cemento e legno convivono in un equilibrio pragmatico. Usiamo il freddo quando serve preservare aromi, il cemento quando desideriamo respiro e stabilità, il legno quando il vino ha struttura sufficiente per attraversarlo.</p>
+        <p>Le scelte non seguono mode. Ogni annata chiede un percorso diverso, ma la direzione resta costante: vini tesi, profondi, capaci di evolvere senza perdere identità.</p>
+      </div>
+      <div class="media-frame image-reveal">
+        <img src="/images/cellar-barrels.png" alt="Botti e tonneaux nella barricaia" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Scopri la tenuta dal vivo"
+    text="Le visite sono disponibili su prenotazione, con percorsi calibrati per privati, professionisti e piccoli gruppi."
+    ctaLabel="Prenota una visita"
+    ctaHref="/contatti/"
+    secondaryLabel="Le esperienze"
+    secondaryHref="/esperienze/"
+  />
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import Button from "./Button.astro";
+
+type Props = {
+  eyebrow?: string;
+  title: string;
+  text: string;
+  ctaLabel: string;
+  ctaHref: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+  tone?: "light" | "dark";
+};
+
+const {
+  eyebrow,
+  title,
+  text,
+  ctaLabel,
+  ctaHref,
+  secondaryLabel,
+  secondaryHref,
+  tone = "dark"
+} = Astro.props;
+---
+
+<section class:list={["cta-section", `cta-section--${tone}`]}>
+  <div class="container cta-section__inner" data-reveal>
+    <div>
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      <h2>{title}</h2>
+      <p>{text}</p>
+    </div>
+    <div class="cta-section__actions">
+      <Button href={ctaHref} variant={tone === "dark" ? "secondary" : "primary"}>{ctaLabel}</Button>
+      {secondaryLabel && secondaryHref && (
+        <Button href={secondaryHref} variant={tone === "dark" ? "ghost" : "dark"}>{secondaryLabel}</Button>
+      )}
+    </div>
+  </div>
+</section>

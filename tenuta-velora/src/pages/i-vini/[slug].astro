@@ -1,0 +1,101 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../../components/Hero.astro";
+import WineCard from "../../components/WineCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import wines from "../../data/wines.json";
+
+export function getStaticPaths() {
+  return wines.map((wine) => ({
+    params: { slug: wine.slug },
+    props: { wine }
+  }));
+}
+
+const { wine } = Astro.props;
+const relatedWines = wines.filter((item) => item.slug !== wine.slug).slice(0, 3);
+---
+
+<BaseLayout
+  title={`${wine.nome} ${wine.annata}`}
+  description={`${wine.nome} ${wine.annata}: ${wine.descrizioneBreve} Scopri scheda tecnica, note di degustazione e abbinamenti.`}
+  image={wine.immagine}
+>
+  <Hero
+    variant="compact"
+    eyebrow={`${wine.categoria} · ${wine.annata}`}
+    title={wine.nome}
+    text={wine.descrizioneBreve}
+    image={wine.immagine}
+    ctaLabel="Prenota degustazione"
+    ctaHref="/contatti/"
+  />
+
+  <section class="section">
+    <div class="container wine-detail">
+      <div class="wine-detail__image image-reveal">
+        <img src={wine.immagine} alt={`Bottiglia ${wine.nome}`} loading="eager" decoding="async" />
+      </div>
+
+      <div class="wine-detail__content">
+        <div class="copy-stack" data-reveal>
+          <p class="eyebrow">Racconto del vino</p>
+          <h2>{wine.nome} {wine.annata}</h2>
+          {wine.descrizioneLunga.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+
+        <div class="wine-accordions" data-accordion data-reveal>
+          <details open>
+            <summary>Profilo tecnico</summary>
+            <div class="wine-accordions__body">
+              <dl class="detail-list">
+                <div><dt>Categoria</dt><dd>{wine.categoria}</dd></div>
+                <div><dt>Vitigno</dt><dd>{wine.vitigno}</dd></div>
+                <div><dt>Alcol</dt><dd>{wine.alcol}</dd></div>
+                <div><dt>Servizio</dt><dd>{wine.temperaturaServizio}</dd></div>
+                <div><dt>Affinamento</dt><dd>{wine.affinamento}</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details>
+            <summary>Note degustative</summary>
+            <div class="wine-accordions__body">
+              <ul>
+                {wine.noteDegustative.map((note) => <li>{note}</li>)}
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>Abbinamenti</summary>
+            <div class="wine-accordions__body">
+              <ul>
+                {wine.abbinamenti.map((pairing) => <li>{pairing}</li>)}
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="section-intro" data-reveal>
+        <p class="eyebrow">Altri vini</p>
+        <h2>Continua la degustazione</h2>
+      </div>
+      <div class="wine-grid">
+        {relatedWines.map((item) => <WineCard wine={item} />)}
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Costruisci una degustazione intorno a questo vino"
+    text="Scrivici per verificare disponibilità, annate in cantina e percorsi dedicati ai piccoli gruppi."
+    ctaLabel="Contatta la tenuta"
+    ctaHref="/contatti/"
+  />
+</BaseLayout>

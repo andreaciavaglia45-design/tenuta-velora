@@ -1,0 +1,29 @@
+---
+type Props = {
+  href?: string;
+  variant?: "primary" | "secondary" | "dark" | "ghost";
+  label?: string;
+  type?: "button" | "submit" | "reset";
+  class?: string;
+};
+
+const {
+  href,
+  variant = "primary",
+  label,
+  type = "button",
+  class: className = ""
+} = Astro.props;
+
+const classes = ["button", `button--${variant}`, className];
+---
+
+{href ? (
+  <a class:list={classes} href={href}>
+    <slot>{label}</slot>
+  </a>
+) : (
+  <button class:list={classes} type={type}>
+    <slot>{label}</slot>
+  </button>
+)}

@@ -1,0 +1,61 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import JournalCard from "../../components/JournalCard.astro";
+import CTASection from "../../components/CTASection.astro";
+import journal from "../../data/journal.json";
+
+export function getStaticPaths() {
+  return journal.map((article) => ({
+    params: { slug: article.slug },
+    props: { article }
+  }));
+}
+
+const { article } = Astro.props;
+const relatedArticles = journal.filter((item) => item.slug !== article.slug).slice(0, 3);
+---
+
+<BaseLayout
+  title={article.seoTitle}
+  description={article.seoDescription}
+  image={article.immagine}
+  type="article"
+  bodyClass="nav-on-light"
+>
+  <article>
+    <header class="article-header">
+      <div class="container article-header__inner">
+        <div data-reveal>
+          <p class="article-meta">{article.categoria} · {article.tempoLettura} · {article.autore}</p>
+          <h1>{article.titolo}</h1>
+        </div>
+        <div class="article-hero-image image-reveal">
+          <img src={article.immagine} alt={article.titolo} loading="eager" decoding="async" />
+        </div>
+      </div>
+    </header>
+
+    <div class="article-body">
+      {article.contenuto.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </article>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="section-intro" data-reveal>
+        <p class="eyebrow">Altri articoli</p>
+        <h2>Dal Journal</h2>
+      </div>
+      <div class="journal-grid">
+        {relatedArticles.map((item) => <JournalCard article={item} />)}
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Porta questi racconti nel tuo portfolio"
+    text="Il Journal dimostra come un sito statico possa sembrare editoriale e aggiornabile anche senza un CMS reale."
+    ctaLabel="Vedi il case study"
+    ctaHref="/case-study/"
+  />
+</BaseLayout>
